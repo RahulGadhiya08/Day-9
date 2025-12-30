@@ -49,51 +49,90 @@ a:active {
   color: blue;
 }
 
-.fourth::selection{
+.fourth::selection {
   background-color: blueviolet;
   color: white;
 }
 
-.fourth p::before{
-  color:  blueviolet;
+.fourth p::before {
+  color: blueviolet;
   content: "Hello";
+}
 
-} 
-
-.fourth::first-letter{
+.fourth::first-letter {
   color: brown;
 }
 
-.fourth p::first-line{
+.fourth p::first-line {
   color: brown;
 }
 
-.fourth p::after{
+.fourth p::after {
   color: blue;
   content: "Hii";
 }
 
-.fifth #none{
+.fifth span {
   background-color: burlywood;
 }
 
-.fifth #block{
-  background-color: burlywood;
+.fifth #block {
   display: block;
 }
-.fifth #flex{
-  background-color: burlywood;
+.fifth .flex {
   display: flex;
+  justify-content: space-around;
 }
-.fifth #inline{
-  background-color: burlywood;
+.fifth #inline {
   display: inline;
 }
-.fifth #grid{
-  background-color: burlywood;
+.fifth .grid {
   display: grid;
 }
-.fifth #inline-block{
-  background-color: burlywood;
+.fifth #inline-block {
   display: inline-block;
+  height: 30px;
+}
+
+.relative {
+  position: relative;
+}
+.absolute {
+  position: absolute;
+}
+.fixed {
+  position: fixed;
+}
+.sticky {
+  position: sticky;
+}
+
+.image img {
+  height: 200px;
+}
+.image {
+  justify-content: center;
+  display: flex;
+}
+.image img:hover {
+  transform: scale(1.2);
+}
+
+.square {
+  list-style-type: square;
+}
+.circle {
+  list-style-type: circle;
+}
+.roman {
+  list-style-type: upper-roman;
+}
+.inside {
+  list-style-position: inside;
+}
+.outside {
+  list-style-position: outside;
+}
+.image {
+  list-style-image: url("https://cdn-icons-png.flaticon.com/16/616/616554.png");
 }
