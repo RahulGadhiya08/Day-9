@@ -1,0 +1,99 @@
+.container {
+  height: 100px;
+  width: 100px;
+
+  margin-right: 50px;
+}
+
+.main {
+  display: flex;
+}
+
+#top {
+  background-color: blue;
+  border-top: 1px solid black;
+}
+#right {
+  background-color: blueviolet;
+  border-right: 1px solid black;
+}
+#left {
+  background-color: brown;
+  border-left: 1px solid black;
+}
+#bottom {
+  background-color: cadetblue;
+  border-bottom: 1px solid black;
+}
+
+.pseudo {
+  height: 100px;
+  margin-top: 50px;
+  width: 100px;
+  background-color: aqua;
+}
+
+.pseudo:hover {
+  height: 150px;
+  width: 150px;
+  background-color: blue;
+  margin-left: 50px;
+  transition: ease-in;
+}
+
+a:visited {
+  color: aqua;
+}
+
+a:active {
+  color: blue;
+}
+
+.fourth::selection{
+  background-color: blueviolet;
+  color: white;
+}
+
+.fourth p::before{
+  color:  blueviolet;
+  content: "Hello";
+
+} 
+
+.fourth::first-letter{
+  color: brown;
+}
+
+.fourth p::first-line{
+  color: brown;
+}
+
+.fourth p::after{
+  color: blue;
+  content: "Hii";
+}
+
+.fifth #none{
+  background-color: burlywood;
+}
+
+.fifth #block{
+  background-color: burlywood;
+  display: block;
+}
+.fifth #flex{
+  background-color: burlywood;
+  display: flex;
+}
+.fifth #inline{
+  background-color: burlywood;
+  display: inline;
+}
+.fifth #grid{
+  background-color: burlywood;
+  display: grid;
+}
+.fifth #inline-block{
+  background-color: burlywood;
+  display: inline-block;
+}
